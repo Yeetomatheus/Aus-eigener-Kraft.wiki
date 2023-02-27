@@ -1,0 +1,2 @@
+Welcome to the Aus-eigener-Kraft wiki!
+Die App aus eigener Kraft ist eine Schritt- und Kilometerzählerapp, welche in Rahmen des WPU Informatikunterrichts programmiert wird. Die App soll Schülern ermöglichen ihre Schritte und Kilometer verteilt über den Tag in einem Regiester zu sammeln. Grundstein für die App ist eine Schritt- und Kilometerzähl Aktion an unserer Schule, für welche noch eine passende App benötigt ist, unsere Gruppe hat sich entschieden sich diesem Problem zu stellen. Keine Macht für niemanden!!!!
